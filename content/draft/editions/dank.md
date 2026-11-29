@@ -20,7 +20,9 @@ Noch bevor ich mit dem Übersetzungsprojekt begann, hat Karl Lew mich dazu ermut
 
 Eine weitere unschätzbare Hilfe ist die Übersetzungs-Software Bilara, die ursprünglich von Blake Walshe entwickelt und später von HongDa auf eine neue Grundlage gestellt wurde. Ebenso dankei ich all den ehrenamtlichen Helfern, die an SuttaCentral und Bilara mitwirken.
 
-Für gründliches und systematisches Korrekturlesen danke ich Olivia Haas, Annegret G., Sonja Büge, Katrin Felix-Gregory und Regina Seitz. Viele andere haben  mir ebenfalls mit Rückmeldungen geholfen, darunter ganz besonders Beaver, der meine Arbeit auf leicht übersehene Kleinigkeiten wie Leerzeichen, Anführungsstriche und Ähnliches untersucht hat.
+Für gründliches und systematisches Korrekturlesen danke ich Olivia Haas, Annegret G., Sonja Büge, Katrin Felix-Gregory und Regina Seitz. Viele andere haben  mir ebenfalls mit Rückmeldungen geholfen, darunter ganz besonders Beaver, der meine Arbeit auf leicht übersehene Kleinigkeiten wie korrekte Leerzeichen, Anführungsstriche und Ähnliches untersucht hat.
+
+Mein Dank geht auch an meine Eltern und meine Schwester, Ärzte, Handwerker und andere, durch die ich die äußeren Gegebenheiten finde, um an dem Übersetzungsprojekt zu arbeiten.
 
 Des weiteren gilt mein Dank all den Vielen, die dieses Projekt wohlwollend begleiten. Was immer es der Welt an Gutem anzubieten hat, sie alle haben ihren Anteil daran!
 
