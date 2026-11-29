@@ -8,6 +8,6 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/dn/iti/sujato?lang=de)
 
-## Vorwort zum Itivuttaka
+## Vorwort der Übersetzerin zum Itivuttaka
 
 Hier kommt der Text …

@@ -8,6 +8,6 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/an/en/sujato?lang=de)
 
-## Vorwort zum Aṅguttara-Nikāya
+## Vorwort der Übersetzerin zum Aṅguttara-Nikāya
 
 Hier kommt der Text …

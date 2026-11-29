@@ -8,6 +8,6 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/thag/en/sujato?lang=de)
 
-## Vorwort zum Theragāthā
+## Vorwort der Übersetzerin zum Theragāthā
 
 Hier kommt der Text …

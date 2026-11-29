@@ -8,6 +8,6 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/mn/en/sujato?lang=de)
 
-## Vorwort zum Majjhima-Nikāya
+## Vorwort der Übersetzerin zum Majjhima-Nikāya
 
 Hier kommt der Text …

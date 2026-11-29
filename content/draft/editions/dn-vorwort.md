@@ -8,6 +8,6 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/dn/en/sujato?lang=de)
 
-## Vorwort zum Dīgha-Nikāya
+## Vorwort der Übersetzerin zum Dīgha-Nikāya
 
 Hier kommt der Text …

@@ -8,6 +8,6 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/ud/en/sujato?lang=de)
 
-## Vorwort zum Udāna
+## Vorwort der Übersetzerin zum Udāna
 
 Hier kommt der Text …
