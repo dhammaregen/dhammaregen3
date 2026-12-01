@@ -20,5 +20,5 @@ Eine weitere unschätzbare Hilfe ist die Übersetzungs-Software Bilara, die ursp
 
 Für gründliches und systematisches Korrekturlesen danke ich Olivia Haas, Annegret G., Sonja Büge, Katrin Felix-Gregory und Regina Seitz. Viele andere haben  mir ebenfalls mit Rückmeldungen geholfen, darunter ganz besonders Beaver, der meine Arbeit auf leicht übersehene Kleinigkeiten wie korrekte Leerzeichen, Anführungsstriche und Ähnliches untersucht hat.
 
-Des weiteren gilt mein Dank all den Vielen, die dieses Projekt wohlwollend begleiten. Ohne sie alle wäre es nie möglich gewesen!
+Des weiteren gilt mein Dank all den Vielen, die dieses Projekt wohlwollend begleiten. Ohne euch alle wäre es nie möglich gewesen!
 
