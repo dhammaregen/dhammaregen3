@@ -10,7 +10,7 @@ order: 3
 
 ## Dank
 
-Mit großer Dankbarkeit denke ich an die Menschen, durch die ich die Lehre des Buddha kennenlernte, darunter besonders Khenpo Yeshe Choedhar Rinpoche sowie die Freunde, die Begegnungen mit ihm und anderen ermöglichten; ebenso an die, die mir halfen, einen Blick für die Tiefe und Schönheit der Suttas zu entwickeln, wie Ajahn Brahm, Bhikkhu Sujato und Bhikkhu Brahmali.
+Mit großer Dankbarkeit denke ich an die Menschen, durch die ich die Lehre des Buddha kennenlernte, darunter besonders Khenpo Yeshe Choedhar Rinpoche sowie die Freunde, die Begegnungen mit ihm und anderen Lehrern ermöglichten; ebenso an die, die mir halfen, einen Blick für die Tiefe und Schönheit der Suttas zu entwickeln, wie Ajahn Brahm, Bhikkhu Sujato und Bhikkhu Brahmali.
 
 Ganz besonders möchte ich Bhikkhu Sujato danken, der die englische Übersetzung anfertigte, auf die ich mich bei meinem Übersetzungsprojekt stütze. Zusammen mit dem Team von SuttaCentral unterstützt er auf seiner englischen Version aufbauende Übersetzungen in andere Sprachen und deren Veröffentlichung.
 
