@@ -16,7 +16,4 @@ order: 3
 
 ### Diese Übersetzung
 
-Diese Übersetzung …
-
-This translation aims to make a clear, readable, and accurate rendering of the Itivuttaka, preserving consistency with Sujato’s renderings of the main nikāyas.
-Get this book in any of these formats 
+Diese Übersetzung war Teil eines Projekts, die vier Pali-Nikāyas sowie die älteren Teile des Khuddaka-Nikāya ins Deutsche zu übersetzen. Die Übersetzung stützt sich sehr stark auf Bhikkhu Sujatos englische Übersetzung. Die Ziele des Projekts sind: einfaches, leicht verständliches Deutsch; einheitliche Terminologie; möglichst genaue Wiedergabe des Pali; kein Copyright. 

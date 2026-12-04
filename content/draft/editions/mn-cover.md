@@ -6,14 +6,14 @@ img-alt: Dhamma-Rad in Form einer Blume
 order: 3
 ---
 
-[Zum Vergleich](https://suttacentral.net/edition/iti/en/sujato?lang=de)
+[Zum Vergleich](https://suttacentral.net/edition/mn/en/sujato?lang=de)
 
 
-## <div style="text-align: center;">So wurde es gesagt</div>
-#### <div style="text-align: center;">Eine Übersetzung des Itivuttaka</div>
+## <div style="text-align: center;">Mittlere Lehrreden</div>
+#### <div style="text-align: center;">Eine Übersetzung des Majjhima-Nikāya</div>
 
 <div style="text-align: center;">Silashin Sabbamitta</div>
 
 ### Diese Übersetzung
 
-Diese Übersetzung …
+Diese Übersetzung war Teil eines Projekts, die vier Pali-Nikāyas sowie die älteren Teile des Khuddaka-Nikāya ins Deutsche zu übersetzen. Die Übersetzung stützt sich sehr stark auf Bhikkhu Sujatos englische Übersetzung. Die Ziele des Projekts sind: einfaches, leicht verständliches Deutsch; einheitliche Terminologie; möglichst genaue Wiedergabe des Pali; kein Copyright. 
