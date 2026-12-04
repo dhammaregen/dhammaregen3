@@ -6,7 +6,7 @@ img-alt: Dhamma-Rad in Form einer Blume
 order: 3
 ---
 
-[Zum Vergleich](https://suttacentral.net/edition/dn/iti/sujato?lang=de)
+[Zum Vergleich](https://suttacentral.net/edition/dn/iti/sujato/preface?lang=de)
 
 ## Vorwort der Übersetzerin zum Itivuttaka
 
