@@ -16,4 +16,4 @@ order: 3
 
 ### Diese Übersetzung
 
-Diese Übersetzung zielt darauf ab, den Dhammapada klar, gut lesbar und genau wiederzugeben. Sie stützt sich sehr stark auf Bhikkhu Sujatos englische Übersetzung. Das Ziel ist, die Bedeutung so klar wie möglich zu machen.
+Diese Übersetzung war Teil eines Projekts, die vier Pali-Nikāyas sowie die älteren Teile des Khuddaka-Nikāya ins Deutsche zu übersetzen. Die Übersetzung stützt sich sehr stark auf Bhikkhu Sujatos englische Übersetzung. Die Ziele des Projekts sind: einfaches, leicht verständliches Deutsch; einheitliche Terminologie; möglichst genaue Wiedergabe des Pali; kein Copyright. 
