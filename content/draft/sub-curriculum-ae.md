@@ -62,6 +62,7 @@ Bild: aufgeschlagenes Buch mit Brille unter Baum (studium5-4-200.png)
 - MN 38
 - MN 54
 - MN 85
+- MN 143
 - Ud 1.1-3
 
 ### Sonstiges
@@ -122,6 +123,7 @@ Alle im Folgenden angegebenen Sutta-Links gehen zu SuttaCentral. Zu einem Teil d
   - Rolle für die Wiedergeburt
     - Bṛihadāraṇyaka-Upanishad 4.4.2 ff: [https://archive.org/details/sechzigupanishad00deusuoft/page/474/mode/2up](https://archive.org/details/sechzigupanishad00deusuoft/page/474/mode/2up)
     - SN 12.39: Bewusstsein wird verankert [https://suttacentral.net/sn12.39/de/sabbamitta](https://suttacentral.net/sn12.39/de/sabbamitta)
+    - MN 143: Verankern des Bewusstseins [https://suttacentral.net/mn143/de/sabbamitta](https://suttacentral.net/mn143/de/sabbamitta)
     - MN 38: Vorgang der Wiedergeburt [https://suttacentral.net/mn38/de/sabbamitta](https://suttacentral.net/mn38/de/sabbamitta)  
 - Name und Form
   - Desktop
