@@ -1,6 +1,6 @@
 {
   "name": "dhammaregent3",
-  "version": "1.82.7",
+  "version": "1.82.8",
   "description": "Site template for EBT-Vue3 applications",
   "main": "src/index.mjs",
   "private": false,
