@@ -28,5 +28,5 @@ Die Weisheit dieser „Dhammasprüche“ hat, auch und gerade angesichts der Her
 > Denn niemals wird Hass  
 > durch Hass beigelegt;  
 > durch Liebe wird er beigelegt:  
-> Das ist eine Lehre von alters her. 
+> Das ist eine althergebrachte Lehre. 
 
