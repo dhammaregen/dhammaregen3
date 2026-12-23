@@ -6,8 +6,6 @@ img-alt: Dhamma-Rad in Form einer Blume
 order: 3
 ---
 
-[Zum Vergleich](https://suttacentral.net/edition/dhp/en/sujato/preface?lang=de)
-
 ## Kolophon
 
 ### Die Übersetzerin
@@ -25,6 +23,8 @@ Als 2018 Bhikkhu Sujatos englische Neuübersetzung der vier Hauptnikāyas des Pa
 2021 wurde Sabbamitta von dem burmesischen Bhikkhu Kusalasami zur Silashin in dieser Tradition ordiniert, wobei die österreichische Nonne Santacitta Bhikkhuni als ihre Mentorin eine entscheidende Hilfe war.
 
 Silashin Sabbamitta lebt nach dem Tod ihrer Mutter 2020 weiterhin bei ihrem hochbetagten Vater. … 
+
+Wie alle Bilara-Übersetzungen auf SuttaCentral sind auch Sabbamittas deutsche Übersetzungen ohne Copyright-Beschränkungen für alle nutzbar.
 
 ### Vorgehensweise
 
