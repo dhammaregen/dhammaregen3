@@ -32,7 +32,7 @@ Diese Übersetzung zielt darauf ab, den Dhammapada in einfachem, leicht verstän
 
 ### Über SuttaCentral
 
-SuttaCentral publiziert frühe buddhistische Texte. Seit 2005 stellen wir Quelltexte auf Pali, Chinesisch, Sanskrit, Tibetisch und in anderen Sprachen bereit, wie auch Parallelen zwischen diesen Texten und Übersetzungen in viele moderne Sprachen. Wir bauen auf der Arbeit von Generationen von Wissenschaftlern auf und bieten unseren Beitrag kostenlos an. 
+SuttaCentral publiziert frühe buddhistische Texte. Seit 2005 stellen wir Quelltexte auf Pali, Chinesisch, Sanskrit, Tibetisch und in anderen Sprachen bereit, wie auch Parallelen zwischen diesen Texten sowie Übersetzungen in viele moderne Sprachen. Wir bauen auf der Arbeit von Generationen von Wissenschaftlern auf und bieten unseren Beitrag kostenlos an. 
 
 SuttaCentral lebt durch ehrenamtliche Beiträge, und zusätzlich stellen wir auch professionelle Entwickler an. Wir bieten ein Förderprogramm für Übersetzungen hoher Qualität aus den ursprünglichen Sprachen an. Die finanzielle Unterstützung für SuttaCentral wird durch den *SuttaCentral Development Trust*, einen gemeinnützigen Trust mit Sitz in Australien, verwaltet.
 
