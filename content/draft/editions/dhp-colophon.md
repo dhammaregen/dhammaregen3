@@ -6,7 +6,7 @@ img-alt: Dhamma-Rad in Form einer Blume
 order: 3
 ---
 
-## Kolophon
+## Schlussvermerk
 
 ### Die Übersetzerin
 

@@ -14,7 +14,7 @@
 “heading.blurbs”: “Zusammenfassung”,
 “heading.endnotes”: “Anmerkungen”,
 “heading.colophon”: “Schlussvermerk”,
-“imprint.translation”: “{title} ist eine Übersetzung des {root_title} von {creator}.”,
+“imprint.translation”: “Die {title} sind eine Übersetzung des {root_title} von {creator}.”,
 “imprint.waiver”: “{creator} hat auf alle urheberrechtlichen und verwandten Scutzrechte an {title} verzichtet, soweit das gesetzlich möglich ist.”,
 “imprint.origin”: “Dieses Werk wurde von {country} aus publiziert.”,
 “country.AU”: “Australien”,
