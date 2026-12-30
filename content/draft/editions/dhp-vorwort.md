@@ -8,7 +8,7 @@ order: 3
 
 [Zum Vergleich](https://suttacentral.net/edition/dhp/en/sujato/preface?lang=de)
 
-## Vorwort der Übersetzerin zum Dhammapada
+## Vorwort zum Dhammapada
 
 In der Schule lernte ich, nach Französisch, Latein als zweite Fremdsprache. Ich kann nicht sagen, dass ich es besonders mochte, und nie hätte ich geahnt, dass es mir einmal im Zusammenhang mit einem spirituellen Text von Nutzen sein würde.
 

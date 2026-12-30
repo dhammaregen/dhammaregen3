@@ -7,7 +7,7 @@
 “heading.imprint”: “Impressum”,
 “heading.foreword”: “Vorbemerkung”,
 “heading.foreword-sujato”: "Geleitwort von Bhikkhu Sujato"
-“heading.preface”: “Vorwort der Übersetzerin”,
+“heading.preface”: “Vorwort”,
 “heading.general_introduction”: “Allgemeine Einführung”,
 “heading.introduction”: “Einführung”,
 “heading.acknowledgements”: “Dank”,
